@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayush — Developer & Designer Portfolio</title>
+  <meta name="description" content="Personal portfolio of Ayush — Full-stack developer, AI enthusiast, and creative designer. Explore projects, skills, and experience." />
+  <meta name="keywords" content="portfolio, developer, designer, AI, full-stack, web development" />
+  <meta name="author" content="Ayush" />
+  <meta name="theme-color" content="#0a0a1a" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-ring"></div>
+      <span class="preloader-text">Loading</span>
+    </div>
+  </div>
+
+  <!-- ============ PARTICLE CANVAS ============ -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ============ CURSOR GLOW (desktop only) ============ -->
+  <div id="cursorGlow" class="cursor-glow"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Ayush<span class="logo-bracket"> /&gt;</span>
+      </a>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Journey</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <button id="hamburger" class="hamburger" aria-label="Toggle navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section id="hero" class="hero section">
+    <div class="hero-content">
+      <div class="hero-badge animate-on-scroll">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-title animate-on-scroll">
+        Hi, I'm <span class="gradient-text">Ayush</span>
+      </h1>
+      <div class="hero-subtitle animate-on-scroll">
+        <span id="typedText" class="typed-text"></span>
+        <span class="typed-cursor">|</span>
+      </div>
+      <p class="hero-description animate-on-scroll">
+        I craft elegant digital experiences at the intersection of design, code, and artificial intelligence. Turning complex ideas into beautifully simple solutions.
+      </p>
+      <div class="hero-cta animate-on-scroll">
+        <a href="#projects" class="btn btn-primary">
+          <i data-lucide="layers" class="btn-icon"></i>
+          View My Work
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i data-lucide="send" class="btn-icon"></i>
+          Get In Touch
+        </a>
+      </div>
+      <div class="hero-stats animate-on-scroll">
+        <div class="stat">
+          <span class="stat-number" data-target="15">0</span>+
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="3">0</span>+
+          <span class="stat-label">Years Exp.</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="10">0</span>+
+          <span class="stat-label">Happy Clients</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT SECTION ============ -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-tag">// About Me</span>
+        <h2 class="section-title">Passionate about building <span class="gradient-text">the future</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text animate-on-scroll">
+          <p>
+            I'm a <strong>full-stack developer</strong> and <strong>AI enthusiast</strong> who thrives on building impactful digital products. With a deep curiosity for emerging technologies, I blend creativity with engineering to bring ideas to life.
+          </p>
+          <p>
+            From crafting pixel-perfect user interfaces to architecting scalable backends and training machine learning models, I enjoy the entire spectrum of modern software development. I believe great products are born at the intersection of design thinking and technical excellence.
+          </p>
+          <p>
+            When I'm not coding, you'll find me exploring open-source projects, writing technical blogs, or competing in hackathons. I'm always looking for new challenges and opportunities to grow.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i data-lucide="zap"></i>
+              <span>Fast Learner</span>
+            </div>
+            <div class="highlight-item">
+              <i data-lucide="target"></i>
+              <span>Detail-Oriented</span>
+            </div>
+            <div class="highlight-item">
+              <i data-lucide="users"></i>
+              <span>Team Player</span>
+            </div>
+            <div class="highlight-item">
+              <i data-lucide="rocket"></i>
+              <span>Problem Solver</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual animate-on-scroll">
+          <div class="code-window">
+            <div class="code-header">
+              <div class="code-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="code-title">about.js</span>
+            </div>
+            <pre class="code-body"><code><span class="code-keyword">const</span> <span class="code-var">ayush</span> = {
+  <span class="code-prop">role</span>: <span class="code-string">"Full-Stack Developer"</span>,
+  <span class="code-prop">passion</span>: <span class="code-string">"AI & Creative Tech"</span>,
+  <span class="code-prop">languages</span>: [
+    <span class="code-string">"JavaScript"</span>, <span class="code-string">"Python"</span>,
+    <span class="code-string">"TypeScript"</span>, <span class="code-string">"C++"</span>
+  ],
+  <span class="code-prop">motto</span>: <span class="code-string">"Build. Learn. Repeat."</span>,
+  <span class="code-prop">isAvailable</span>: <span class="code-bool">true</span>
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS SECTION ============ -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-tag">// Portfolio</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-desc">A curated collection of work that showcases my skills in design, development, and AI.</p>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project Card 1 -->
+        <article class="project-card animate-on-scroll" id="project-1">
+          <div class="project-image">
+            <div class="project-image-placeholder" style="background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%);">
+              <i data-lucide="brain" style="width:64px;height:64px;opacity:0.3;"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="Live Demo">
+                <i data-lucide="external-link"></i>
+              </a>
+              <a href="#" class="project-link" aria-label="GitHub Repository">
+                <i data-lucide="github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">AI Content Generator</h3>
+            <p class="project-desc">An intelligent platform that leverages GPT models to generate, refine, and optimize content for blogs, social media, and marketing.</p>
+            <div class="project-tech">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">OpenAI API</span>
+              <span class="tech-tag">MongoDB</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Card 2 -->
+        <article class="project-card animate-on-scroll" id="project-2">
+          <div class="project-image">
+            <div class="project-image-placeholder" style="background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 50%, #6366f1 100%);">
+              <i data-lucide="bar-chart-3" style="width:64px;height:64px;opacity:0.3;"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="Live Demo">
+                <i data-lucide="external-link"></i>
+              </a>
+              <a href="#" class="project-link" aria-label="GitHub Repository">
+                <i data-lucide="github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Real-Time Analytics Dashboard</h3>
+            <p class="project-desc">A high-performance dashboard visualizing live data streams with interactive charts, filters, and customizable widgets.</p>
+            <div class="project-tech">
+              <span class="tech-tag">Next.js</span>
+              <span class="tech-tag">D3.js</span>
+              <span class="tech-tag">WebSocket</span>
+              <span class="tech-tag">PostgreSQL</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Card 3 -->
+        <article class="project-card animate-on-scroll" id="project-3">
+          <div class="project-image">
+            <div class="project-image-placeholder" style="background: linear-gradient(135deg, #f43f5e 0%, #e11d48 50%, #be123c 100%);">
+              <i data-lucide="shopping-bag" style="width:64px;height:64px;opacity:0.3;"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="Live Demo">
+                <i data-lucide="external-link"></i>
+              </a>
+              <a href="#" class="project-link" aria-label="GitHub Repository">
+                <i data-lucide="github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">E-Commerce Platform</h3>
+            <p class="project-desc">A fully featured online store with cart management, Stripe payments, admin panel, and order tracking capabilities.</p>
+            <div class="project-tech">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Express</span>
+              <span class="tech-tag">Stripe</span>
+              <span class="tech-tag">Redis</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Card 4 -->
+        <article class="project-card animate-on-scroll" id="project-4">
+          <div class="project-image">
+            <div class="project-image-placeholder" style="background: linear-gradient(135deg, #10b981 0%, #059669 50%, #047857 100%);">
+              <i data-lucide="message-circle" style="width:64px;height:64px;opacity:0.3;"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="Live Demo">
+                <i data-lucide="external-link"></i>
+              </a>
+              <a href="#" class="project-link" aria-label="GitHub Repository">
+                <i data-lucide="github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Chat Application</h3>
+            <p class="project-desc">A real-time messaging app with end-to-end encryption, group chats, media sharing, and read receipts.</p>
+            <div class="project-tech">
+              <span class="tech-tag">Vue.js</span>
+              <span class="tech-tag">Socket.io</span>
+              <span class="tech-tag">Firebase</span>
+              <span class="tech-tag">WebRTC</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Card 5 -->
+        <article class="project-card animate-on-scroll" id="project-5">
+          <div class="project-image">
+            <div class="project-image-placeholder" style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 50%, #b45309 100%);">
+              <i data-lucide="image" style="width:64px;height:64px;opacity:0.3;"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="Live Demo">
+                <i data-lucide="external-link"></i>
+              </a>
+              <a href="#" class="project-link" aria-label="GitHub Repository">
+                <i data-lucide="github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">AI Image Enhancer</h3>
+            <p class="project-desc">A deep learning tool that upscales, denoises, and restores images using custom-trained neural networks with a sleek web UI.</p>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">PyTorch</span>
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">React</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Card 6 -->
+        <article class="project-card animate-on-scroll" id="project-6">
+          <div class="project-image">
+            <div class="project-image-placeholder" style="background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 50%, #6d28d9 100%);">
+              <i data-lucide="terminal" style="width:64px;height:64px;opacity:0.3;"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="Live Demo">
+                <i data-lucide="external-link"></i>
+              </a>
+              <a href="#" class="project-link" aria-label="GitHub Repository">
+                <i data-lucide="github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">DevOps CLI Toolkit</h3>
+            <p class="project-desc">A command-line tool suite for automating deployments, managing Docker containers, and monitoring cloud infrastructure.</p>
+            <div class="project-tech">
+              <span class="tech-tag">Go</span>
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">AWS SDK</span>
+              <span class="tech-tag">Cobra</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS SECTION ============ -->
+  <section id="skills" class="skills section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-tag">// Skills</span>
+        <h2 class="section-title">My <span class="gradient-text">Tech Stack</span></h2>
+        <p class="section-desc">Technologies and tools I use to bring ideas to life.</p>
+      </div>
+      <div class="skills-grid">
+
+        <!-- Frontend -->
+        <div class="skill-category animate-on-scroll" id="skill-frontend">
+          <div class="skill-category-header">
+            <div class="skill-icon-wrap" style="--accent: #6366f1;">
+              <i data-lucide="monitor"></i>
+            </div>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #f7df1e;"></div>JavaScript<span class="skill-level">95%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #3178c6;"></div>TypeScript<span class="skill-level">88%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #61dafb;"></div>React<span class="skill-level">92%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #000000;"></div>Next.js<span class="skill-level">85%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #42b883;"></div>Vue.js<span class="skill-level">78%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #38bdf8;"></div>Tailwind CSS<span class="skill-level">90%</span></div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-category animate-on-scroll" id="skill-backend">
+          <div class="skill-category-header">
+            <div class="skill-icon-wrap" style="--accent: #10b981;">
+              <i data-lucide="server"></i>
+            </div>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #68a063;"></div>Node.js<span class="skill-level">90%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #3776ab;"></div>Python<span class="skill-level">88%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #000000;"></div>Express.js<span class="skill-level">87%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #009688;"></div>FastAPI<span class="skill-level">82%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #336791;"></div>PostgreSQL<span class="skill-level">80%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #47a248;"></div>MongoDB<span class="skill-level">85%</span></div>
+          </div>
+        </div>
+
+        <!-- AI / ML -->
+        <div class="skill-category animate-on-scroll" id="skill-ai">
+          <div class="skill-category-header">
+            <div class="skill-icon-wrap" style="--accent: #f43f5e;">
+              <i data-lucide="sparkles"></i>
+            </div>
+            <h3>AI / ML</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #ee4c2c;"></div>PyTorch<span class="skill-level">80%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #ff6f00;"></div>TensorFlow<span class="skill-level">75%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #f0db4f;"></div>Scikit-learn<span class="skill-level">82%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #10a37f;"></div>OpenAI API<span class="skill-level">88%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #ff6f61;"></div>LangChain<span class="skill-level">78%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #150458;"></div>Pandas/NumPy<span class="skill-level">85%</span></div>
+          </div>
+        </div>
+
+        <!-- Tools & DevOps -->
+        <div class="skill-category animate-on-scroll" id="skill-tools">
+          <div class="skill-category-header">
+            <div class="skill-icon-wrap" style="--accent: #f59e0b;">
+              <i data-lucide="wrench"></i>
+            </div>
+            <h3>Tools & DevOps</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #f05032;"></div>Git / GitHub<span class="skill-level">92%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #2496ed;"></div>Docker<span class="skill-level">82%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #ff9900;"></div>AWS<span class="skill-level">75%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #000000;"></div>Vercel<span class="skill-level">88%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #e535ab;"></div>GraphQL<span class="skill-level">78%</span></div>
+            <div class="skill-item"><div class="skill-dot" style="--dot-color: #4285f4;"></div>Firebase<span class="skill-level">83%</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE / EDUCATION TIMELINE ============ -->
+  <section id="experience" class="experience section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-tag">// Journey</span>
+        <h2 class="section-title">Experience & <span class="gradient-text">Education</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item animate-on-scroll" id="timeline-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2024 — Present</span>
+            <h3 class="timeline-title">Full-Stack Developer</h3>
+            <span class="timeline-place">Freelance & Open Source</span>
+            <p>Building scalable web applications and contributing to open-source projects. Specializing in React, Node.js, and AI-powered solutions.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll" id="timeline-2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2023 — 2024</span>
+            <h3 class="timeline-title">AI Research Intern</h3>
+            <span class="timeline-place">Tech Startup</span>
+            <p>Worked on NLP models for content generation and sentiment analysis. Improved model accuracy by 18% through data augmentation techniques.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll" id="timeline-3">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2022 — 2023</span>
+            <h3 class="timeline-title">Hackathon Winner</h3>
+            <span class="timeline-place">Multiple Events</span>
+            <p>Won 5+ hackathons building innovative solutions in healthcare, education, and sustainability using modern web technologies and AI.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll" id="timeline-4">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2021 — Present</span>
+            <h3 class="timeline-title">B.Tech Computer Science</h3>
+            <span class="timeline-place">University</span>
+            <p>Pursuing a degree in Computer Science with a focus on Artificial Intelligence and Machine Learning. Active member of the coding club and tech society.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT SECTION ============ -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-tag">// Contact</span>
+        <h2 class="section-title">Let's work <span class="gradient-text">together</span></h2>
+        <p class="section-desc">Have a project in mind or just want to say hi? I'd love to hear from you.</p>
+      </div>
+      <div class="contact-grid">
+        <form id="contactForm" class="contact-form animate-on-scroll" novalidate>
+          <div class="form-group">
+            <label for="formName">Your Name</label>
+            <input type="text" id="formName" name="name" placeholder="John Doe" required />
+            <span class="form-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="formEmail">Email Address</label>
+            <input type="email" id="formEmail" name="email" placeholder="john@example.com" required />
+            <span class="form-error" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="formSubject">Subject</label>
+            <input type="text" id="formSubject" name="subject" placeholder="Project Inquiry" required />
+            <span class="form-error" id="subjectError"></span>
+          </div>
+          <div class="form-group">
+            <label for="formMessage">Message</label>
+            <textarea id="formMessage" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+          <button type="submit" id="submitBtn" class="btn btn-primary btn-full">
+            <i data-lucide="send" class="btn-icon"></i>
+            Send Message
+          </button>
+          <div id="formSuccess" class="form-success hidden">
+            <i data-lucide="check-circle"></i>
+            <span>Message sent successfully! I'll get back to you soon.</span>
+          </div>
+        </form>
+
+        <div class="contact-info animate-on-scroll">
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <i data-lucide="mail"></i>
+            </div>
+            <h4>Email</h4>
+            <a href="mailto:ayush@example.com">ayush@example.com</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <i data-lucide="map-pin"></i>
+            </div>
+            <h4>Location</h4>
+            <span>India</span>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub" id="social-github">
+              <i data-lucide="github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn" id="social-linkedin">
+              <i data-lucide="linkedin"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Twitter" id="social-twitter">
+              <i data-lucide="twitter"></i>
+            </a>
+            <a href="mailto:ayush@example.com" class="social-link" aria-label="Email" id="social-email">
+              <i data-lucide="mail"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#hero" class="footer-logo">
+        <span class="logo-bracket">&lt;</span>Ayush<span class="logo-bracket"> /&gt;</span>
+      </a>
+      <p class="footer-text">Designed & Built with <span class="footer-heart">♥</span> by Ayush</p>
+      <p class="footer-copyright">&copy; <span id="footerYear"></span> All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ============ SCROLL TO TOP ============ -->
+  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
